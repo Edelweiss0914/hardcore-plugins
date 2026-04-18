@@ -1,0 +1,6 @@
+cooldown-minutes: 120
+
+messages:
+  death-kick: "You died. Reconnect blocked for {remaining}."
+  login-denied: "You are still death-banned. Remaining time: {remaining}."
+

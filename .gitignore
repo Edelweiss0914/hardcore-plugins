@@ -1,0 +1,36 @@
+# Gradle
+.gradle/
+build/
+out/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Runtime server data
+plugins/
+logs/
+world/
+world_nether/
+world_the_end/
+.paper-remapped/
+run/
+
+# Local plugin state
+HardcoreProgression/
+HardcoreDeathban/
+Essentials/
+Vault/
+bStats/
+spark/
+GriefPreventionData/
+
+# Built artifacts
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+

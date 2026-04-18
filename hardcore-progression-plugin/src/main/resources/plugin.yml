@@ -1,0 +1,29 @@
+name: HardcoreProgression
+version: ${version}
+main: dev.cheeze.hardcore.progression.HardcoreProgressionPlugin
+description: Hardcore season progression, economy, black market, and revival token rules.
+author: Codex
+api-version: '1.21.11'
+softdepend:
+  - Vault
+  - Essentials
+  - EssentialsX
+  - GriefPrevention
+  - HardcoreDeathban
+commands:
+  claimshop:
+    description: Sell resources and buy claim blocks.
+    usage: /claimshop <prices|sell|buy>
+  blackmarket:
+    description: Inspect and interact with the black market.
+    usage: /blackmarket <status|compass|bid>
+  hcadmin:
+    description: Hardcore progression administration commands.
+    usage: /hcadmin <status|day|market|token>
+permissions:
+  hardcoreprogression.admin:
+    description: Allows use of hardcore admin commands.
+    default: op
+  hardcoreprogression.dimension.bypass:
+    description: Bypass day-based dimension locks.
+    default: false

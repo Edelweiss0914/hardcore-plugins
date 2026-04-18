@@ -1,0 +1,38 @@
+season:
+  timezone: "Asia/Seoul"
+  operation-window:
+    start: "20:00"
+    end: "24:00"
+
+economy:
+  claim-block-price: 10.0
+  buyback:
+    DIAMOND: 1000.0
+    GOLD_INGOT: 150.0
+    IRON_INGOT: 50.0
+    NETHERITE_INGOT: 10000.0
+
+black-market:
+  duration-minutes: 30
+  pearl-stock: 4
+  token-stock: 1
+  npc-name: "&6암시장 상인"
+  compass-name: "&d암시장 나침반"
+  locations:
+    - "world,0,64,0"
+
+restrictions:
+  blaze-spawn-chance: 0.35
+
+integration:
+  grief-prevention-plugin: "GriefPrevention"
+  deathban-plugin: "HardcoreDeathban"
+
+items:
+  revival-token:
+    material: HEART_OF_THE_SEA
+    name: "&c부활의 증표"
+    lore:
+      - "&7실제 사망 시 자동 소모됩니다."
+      - "&7불사의 토템이 먼저 발동합니다."
+      - "&72시간 입장 제한만 면제합니다."
