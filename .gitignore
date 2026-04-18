@@ -32,5 +32,4 @@ GriefPreventionData/
 
 # Built artifacts
 *.jar
-!gradle/wrapper/gradle-wrapper.jar
-
+!**/gradle/wrapper/gradle-wrapper.jar
